@@ -52,7 +52,7 @@ function ProjectCard({ project, index }: { project: ProjectItem; index: number }
   const [showLightbox, setShowLightbox] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState(0);
 
-  const images = project.previewImages || [];
+  const images = (project.previewImages || []).map(withBasePath);
 
   const handleImageClick = (i: number) => {
     setLightboxIndex(i);
