@@ -26,7 +26,7 @@ export function useBasePath() {
  * Reads from process.env.NEXT_PUBLIC_BASE_PATH at build time
  */
 export function getBasePath(): string {
-  return process.env.NEXT_PUBLIC_BASE_PATH || '';
+  return NEXT_PUBLIC_BASE_PATH=/Portfolio;
 }
 
 export function withBasePath(path: string): string {
